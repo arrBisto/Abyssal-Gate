@@ -1,0 +1,6 @@
+{
+  "name": "Abyssal Gate",
+  "description": "Gothic anime 2.5D horde-survivor action RPG with infinite Gates, Endless arena, and uncapped progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
